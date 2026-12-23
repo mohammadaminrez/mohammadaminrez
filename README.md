@@ -1,11 +1,11 @@
 <div align="center">
 
-# Hi, I'm Mohammad Amin 👋
+# Hi, I'm Mohammad Amin
 
-**Full Stack Developer (Backend & AI focused)** · Brescia, Italy
+**Full Stack Developer (Backend & AI focused)** based in Brescia, Italy
 
-I build production software for startups and SaaS, mostly on the backend:<br/>
-APIs, LLM agents, RAG and document pipelines on AWS.
+I build production software for startups and SaaS, mostly on the backend,<br/>
+working on APIs, LLM agents, RAG and document pipelines on AWS.
 
 <br/>
 
@@ -19,7 +19,7 @@ APIs, LLM agents, RAG and document pipelines on AWS.
 
 | Project | About |
 | --- | --- |
-| [**FoodyAI**](https://github.com/mohammadaminrez/FoodyAI) | AI nutrition tracker that reads meals from photos. Offline-first Flutter app on a serverless AWS backend |
+| [**FoodyAI**](https://github.com/mohammadaminrez/FoodyAI) | AI nutrition tracker that reads meals from photos, built as an offline-first Flutter app on a serverless AWS backend |
 | [**Password Checker Pro**](https://github.com/PasswordCheck/Password-Check) | Open-source Flutter package on pub.dev that scores password strength |
 | [**Contract Automation System**](https://github.com/mohammadaminrez/Contract-Automation-System) | Full-stack contract intelligence system |
 | [**BEWT Assertion Pipeline**](https://github.com/mohammadaminrez/bewt-assertion-pipeline) | Automated pipeline for evaluating LLM-generated Selenium assertions |
